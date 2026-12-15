@@ -1,305 +1,305 @@
 [[Geant4_julia]]
 arch = "aarch64"
-git-tree-sha1 = "1951e4630b5725f1ee6684cd27b0ea477d4c079c"
+git-tree-sha1 = "f2d122402e2cb949e7663aa8025c0f5477c359ce"
 julia_version = "1.10.0"
 os = "macos"
 
     [[Geant4_julia.download]]
-    sha256 = "026cd6f3b76a8dc454696da2b7edd09937a9122304cfd4f51138141629b43bc7"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "4ed652ff55ad114ae1c484ab004587276901c92ac8fbf41eb21511e3991c13b9"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[Geant4_julia]]
 arch = "aarch64"
-git-tree-sha1 = "fcd38c5677bdab2ff347272a36c4b7ad9894b64a"
+git-tree-sha1 = "2b359be95d00745c3d3790aa7ec8e34d05a92b88"
 julia_version = "1.11.1"
 os = "macos"
 
     [[Geant4_julia.download]]
-    sha256 = "22e4d2404518758cc09882626690ec38b13f2702adfcc58b59a350f86414980c"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "6b8a336066c2d84c08b83b84418a66ea05e1b3dd1e066fda23ff6ba7d4d526f9"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[Geant4_julia]]
 arch = "aarch64"
-git-tree-sha1 = "d208eefa284b51dad6e762fb888f6d05cf945880"
+git-tree-sha1 = "991c7f90fb26befb36d7be34e076d0960a782a10"
 julia_version = "1.12.0"
 os = "macos"
 
     [[Geant4_julia.download]]
-    sha256 = "2460160e5eceb1ad1e810246ee96bb4d2790248bc98456c92e34fa541e548557"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "14a168bdfa48199d73769fa2dcfa4bb52840067faf70b72cd93ee42ec8ec246b"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[Geant4_julia]]
 arch = "aarch64"
-git-tree-sha1 = "f6fa1ebb3083f49191bd0256b25ce831a73c96f4"
+git-tree-sha1 = "382c0893b313fd01a7f45bb6b4f53ff86e5ccd3a"
 julia_version = "1.13.0"
 os = "macos"
 
     [[Geant4_julia.download]]
-    sha256 = "8abfc349d09931eec84feb435c8a8a41ae531fd983d07d40c965e5949b31c97b"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "dc42197076d4192bebed6dfdc575a8b24559c840d311d8ff78850042491df5b5"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[Geant4_julia]]
 arch = "aarch64"
-git-tree-sha1 = "a2de1e04bca86318dbbc9c48856c3aeee546bc41"
+git-tree-sha1 = "082d30c4fc542b45def60c6b6b55f13096a467c7"
 julia_version = "1.14.0"
 os = "macos"
 
     [[Geant4_julia.download]]
-    sha256 = "087505c90ca382e79d7d2762e0711acbe279381af1d7553115da3c542c524970"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "d35e9ac459beddd8ad5a65ef1f45cb9c1cbf331fab37dc6caad429c4343407f3"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
 [[Geant4_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "02852131eb73c31f153bb510b52db91f61292585"
-julia_version = "1.10.0"
-libc = "glibc"
-os = "linux"
-
-    [[Geant4_julia.download]]
-    sha256 = "4b9bc5209ef6e6543e6498d85c6d16592c7f9b8fce55a197c01d6bd062337a73"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
-[[Geant4_julia]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "fc428a558fe9d24ce53422287244ab6ca54185b5"
-julia_version = "1.11.1"
-libc = "glibc"
-os = "linux"
-
-    [[Geant4_julia.download]]
-    sha256 = "8be53ea3b664426cbaa33cd8c2997695d0850f038570c7c178a2f811a680aee9"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
-[[Geant4_julia]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "81f0ab70d2f9f07bd5f8229118f944d8907c06d2"
-julia_version = "1.12.0"
-libc = "glibc"
-os = "linux"
-
-    [[Geant4_julia.download]]
-    sha256 = "b1c2c6950f9898b810d67293a884c73401156fb7534b89a85fb250bce78a2022"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
-[[Geant4_julia]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f6f21cdc17a452c8e96c837ec4400775a2d8fedb"
-julia_version = "1.13.0"
-libc = "glibc"
-os = "linux"
-
-    [[Geant4_julia.download]]
-    sha256 = "e7c8c36cd02372b33b9216a166af4f451e5f2561fdbb34c91e5df1ea31e93dd2"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
-[[Geant4_julia]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "17f9a91cffd71b3014c78d67d5a7eb95f8aed7bb"
-julia_version = "1.14.0"
-libc = "glibc"
-os = "linux"
-
-    [[Geant4_julia.download]]
-    sha256 = "538a34f6353a34bcc8cf13681292c383848fb9c3c495e44e829bdff27ba04923"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
-[[Geant4_julia]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "2e8faee3ddada8582df77f7d2aefa5c322e7b1e6"
+git-tree-sha1 = "e4ed806e12b50322658149f9854e26db7780c3e4"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "b0ec73037dbd2a2bb6fa33694706a52017638954232d6c8e3a3c317fea20661d"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "c6a04f4ffd0d9692bdb464485d8d7c48e38dc6bb2d6347cecdbb5d6b18ea4740"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[Geant4_julia]]
-arch = "powerpc64le"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9a783d1f4ef2f045a072d7a17d4f62d70d744cf1"
+git-tree-sha1 = "cab1d6c02850ac6cc9c5933c13e61e179e6b59e5"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "ef11eab218b15bef6d540e932faa93ae1024b3f76fea48f3e8d53bff2e1d2981"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "280ffee6be02daf284312eacc33f736f3028be8016fae13d8bcc31f6e463614e"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[Geant4_julia]]
-arch = "powerpc64le"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8186c75546589782e024a52db5f3c48114be5798"
+git-tree-sha1 = "96db53f7488cbfc26118d9aa9344b1cf470749f8"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "8569a939830c6a139d72b50e6eb17457b8c1fbfe64e740eca1d8f892656b3175"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "0814db8babf275b993ff4019d9fe49ace838692bd0e259cf68dfbf23fc608dd3"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[Geant4_julia]]
-arch = "powerpc64le"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0cfad314120c512fab18dfa133f1ec5aab1458ab"
+git-tree-sha1 = "8805cfdd1268f9ebec4da1561fe1210dd9c254ba"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "d80f17fedd4805f00a5a8ad390f840a6f20a99b871c861c7a32cb3897e8e7855"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "fc386e003289763912e49d4afe55611af9c5fd7fcf9d7c62f51ff1b093a7baf9"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[Geant4_julia]]
-arch = "powerpc64le"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f6112c9eae6d934620d8d8875422b3f1b266f312"
+git-tree-sha1 = "58d390a84aa8451e54928cf3caf1ce8677105af6"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "3eb8159537e8dde4f46c03c06da26acd268ff55d7974b44039f6cdb88b12a612"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "cfe732b2b138d9b9644e50a90c6c9511d975f73bdadc35705f3384780f4df091"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[Geant4_julia]]
-arch = "x86_64"
-git-tree-sha1 = "f2f63efb37e9bc761a04c898d834055fa454d351"
-julia_version = "1.10.0"
-os = "macos"
-
-    [[Geant4_julia.download]]
-    sha256 = "419c92fafc25b29f5622ef8e58078ce83b375dd5f9ab2c775d2c674b10692883"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
-[[Geant4_julia]]
-arch = "x86_64"
-git-tree-sha1 = "9f2f9ae8e2305cb4e3bef5fbfe85aae707a9cd8f"
-julia_version = "1.11.1"
-os = "macos"
-
-    [[Geant4_julia.download]]
-    sha256 = "10e181215006e69c49550e3a9256330df8f3969baca754b3db80785c178f2b82"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
-[[Geant4_julia]]
-arch = "x86_64"
-git-tree-sha1 = "392b7e4581fe739928880ea8f146964961ebf14c"
-julia_version = "1.12.0"
-os = "macos"
-
-    [[Geant4_julia.download]]
-    sha256 = "ae3be0b1b07652d6cf4fb69d0b418c9824c48d0436a92dfd8a94c7b881546669"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
-[[Geant4_julia]]
-arch = "x86_64"
-git-tree-sha1 = "0cee17b326551df736f38f3f4056ae537da8198c"
-julia_version = "1.13.0"
-os = "macos"
-
-    [[Geant4_julia.download]]
-    sha256 = "18f7b37b6349aa257ee0d644204314409363a80625f7a0e981730395e002694b"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
-[[Geant4_julia]]
-arch = "x86_64"
-git-tree-sha1 = "12780dab6722755c1589985fa9fc53c3a6328f80"
-julia_version = "1.14.0"
-os = "macos"
-
-    [[Geant4_julia.download]]
-    sha256 = "415ffd20e055f6a2a1236fd08acdefbc24fcf93dcdb6a9252918f12f1a92d699"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
-[[Geant4_julia]]
-arch = "x86_64"
+arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c1bc56aef6909c83f05f4359cafc7577e0bf8735"
+git-tree-sha1 = "44bd91b83f584b4f627ff94fd38f111ec21b8acb"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "7e3aa6c266509f96fb5fd90fb96fe22b1f06a2c09a77875d4dd6eb45ddf30868"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "9b8b890588156533b3ca7391bcda3c5212422397e6059d5e2ce9b08ac56c74e5"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[Geant4_julia]]
-arch = "x86_64"
+arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2553a4666b6322b8b1e6bcf266b204bd771192ed"
+git-tree-sha1 = "a8d0c409795d7be14f13ae998f8667717ccd320b"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "be3e0d002903a2474ddbdd29e6229d40d8ec3589dbe6db200927cca16f731442"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "76adf7d2066004a62d221683bbcb55843884864a1db1f33a274b2ca2c2b9752c"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[Geant4_julia]]
-arch = "x86_64"
+arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "80ebaae91da7525a361122a2a55db4c477afe4e2"
+git-tree-sha1 = "eb61d4577e526ea8c0def8613a0b70e6a4397912"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "3e0e9971c34030afc97b394af450d527b5e66b52f4cfe9624da53cd45269b439"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "74776bcf45647f965d8fee6ad8b801c639cdbac10b0f966019065311a363d8cf"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[Geant4_julia]]
-arch = "x86_64"
+arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5333214ed82a325823d876490162f0aa7ce736fe"
+git-tree-sha1 = "28b346d8ddc055d40d11887c3295dadcec62c00f"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "68180d50b5ebca9d02ebb91afecfc8d7a5d47b37ff8d506ea084e15dec1de1bb"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "3f2fc60630b6c7776078e6a48ed12f657791d536a34ebdbd6c1f6912f2a5ac3f"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[Geant4_julia]]
-arch = "x86_64"
+arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "87cd2acc56aedfcc6b1ef42b88bd4c4c36eeac77"
+git-tree-sha1 = "3c0f6f570963bc0f6ae73f47f0e012d2d1118537"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[Geant4_julia.download]]
-    sha256 = "79f5c935b2774a7df791b72591b0493b3c3f40f2f32fdac43bd6ffebe09403d0"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "eb92eb2f6a7045981d00b71d2934f2e4c98c52b219d3242e09c4ecc937a1cab6"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+git-tree-sha1 = "d39522969c3494f2c9d74c58ef7073c8ddb823ad"
+julia_version = "1.10.0"
+os = "macos"
+
+    [[Geant4_julia.download]]
+    sha256 = "55d5bf6dea53e195df0ab981efc1cb57c3dd4aa32355f8ced164bf8b8ea68388"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+git-tree-sha1 = "d43e9aa09fade6cafffb6e0f2960e43a7734a62a"
+julia_version = "1.11.1"
+os = "macos"
+
+    [[Geant4_julia.download]]
+    sha256 = "7d89934ffd9d1e6d9f48a137b0c9ce017e8bb948c8b3966fd4cb4706303d837b"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+git-tree-sha1 = "099ad24dbcb86b448d63955affa7f2d34d691aac"
+julia_version = "1.12.0"
+os = "macos"
+
+    [[Geant4_julia.download]]
+    sha256 = "64361e055d2753e11717e308d4ee5c29248c41c90291d16e275f2d525b62f618"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+git-tree-sha1 = "573cb8c23ceab328c827874b6907eef24a8ec32f"
+julia_version = "1.13.0"
+os = "macos"
+
+    [[Geant4_julia.download]]
+    sha256 = "f837a4823d10084e5bafbb89600df3ceb2b5e6be0dd8de0e797d11567abc0be5"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+git-tree-sha1 = "c72e44883d33cebb1ef371cfe180cd0e73cf99ce"
+julia_version = "1.14.0"
+os = "macos"
+
+    [[Geant4_julia.download]]
+    sha256 = "90b16ba33aa0a429b70241240769fd19e59a39629a018342f6cb230ace4b2e9e"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
 [[Geant4_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5963464d61b9f32bd32b3d0dfff82fcfce694b23"
+git-tree-sha1 = "14c02ed50de2286496c05ebc2e8c2668069f8d24"
+julia_version = "1.10.0"
+libc = "glibc"
+os = "linux"
+
+    [[Geant4_julia.download]]
+    sha256 = "e5fd8920be3cca90818dd53a73b62b96a962edde352ada890550c8cf392e8f6a"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "49ecc7cabbe3ffddf31e342f5a4dc9ad439f474d"
+julia_version = "1.11.1"
+libc = "glibc"
+os = "linux"
+
+    [[Geant4_julia.download]]
+    sha256 = "3c7331c658966e71b18dc1fcd3fb83b21901174435b05d7595e2184b5050f8c2"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "656dbd9e26c03e057e1d1ca6650ea434e72e9c48"
+julia_version = "1.12.0"
+libc = "glibc"
+os = "linux"
+
+    [[Geant4_julia.download]]
+    sha256 = "014e163acc2718afec3924b429cd1c5dea717e9d81cd92e230a1a6e743506c76"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "3908b0085b43e21abbbaf3a059b9542fe5be09cc"
+julia_version = "1.13.0"
+libc = "glibc"
+os = "linux"
+
+    [[Geant4_julia.download]]
+    sha256 = "a377ba127895978885bd6c4390cf77e3778a39473fe5b5d4285a99a91fd5f20b"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d316a8488d9630185d13f71eca3e01d5896f66e9"
+julia_version = "1.14.0"
+libc = "glibc"
+os = "linux"
+
+    [[Geant4_julia.download]]
+    sha256 = "5dffec47a011dc55c249c9409515982eefe7104483c5d733b47572b68c8cdbb9"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+[[Geant4_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "328cd52b207573d93e86b116927e7550dc044cd1"
 julia_version = "1.10.0"
 os = "windows"
 
     [[Geant4_julia.download]]
-    sha256 = "4bf8b13b269d75fd7013549e65c50679a7b383ba3a37d216c0cac72c069737ed"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "47ef44a006bb5a94a23a8cf88a388ece8c1ccd12fddc5e3ca57da352a2e7e77e"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
 [[Geant4_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2369cd59ad49f5b6c34a65a708fe5396a4721ba4"
+git-tree-sha1 = "0193cd90b88ca125ce194822bd2da349aefb479e"
 julia_version = "1.11.1"
 os = "windows"
 
     [[Geant4_julia.download]]
-    sha256 = "2c4394008a58ee3db69fb6df9c0a435e19ab24424e65eef4988365f5cee9785c"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "81c29562f30e68146081c741346b4f32c032587a6f53da97fc63f942b599dd59"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
 [[Geant4_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a9eab1a58e996d8a9bc8bcd771d4142d6ce4e890"
+git-tree-sha1 = "7da8e424e640008c526d816e669504ff8f6f3401"
 julia_version = "1.12.0"
 os = "windows"
 
     [[Geant4_julia.download]]
-    sha256 = "4d67c9913d369618613ccd6e378076a3c53798ab9ffd39f3b1f21bdf37e3f61d"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "ec79b465385b7f40ed77876efe42de23efc49ddf9184f62b99228fb4a76a57cd"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
 [[Geant4_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d8a7007bbe605b654ffb5fe8ca85652cef86a4b0"
+git-tree-sha1 = "872faf84015272b776cee4155741abe2c2ba2a54"
 julia_version = "1.13.0"
 os = "windows"
 
     [[Geant4_julia.download]]
-    sha256 = "b5a0f7d906d1c928f92fa2fe2d7e9aa62140e3d13a7b12d562c363d715bf5f9e"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "bbc120206265975b9f8ab010d3d686fc68d04457636763dea3e7e4c8d75a984e"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
 [[Geant4_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e347dd3869c77d80595cdf3b3012080e825a1aa9"
+git-tree-sha1 = "29c077c0f498ed5bd3febab577d23abafe6b1022"
 julia_version = "1.14.0"
 os = "windows"
 
     [[Geant4_julia.download]]
-    sha256 = "0b1ba150002292e703d95c4bd5de60583237ef87c1db253d3db48c2e2433802f"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.4.2+0/Geant4_julia.v0.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "dd6f99d85ee3becb1cea03e286ab6afdb8dc3be6ea5b00dd26092b26236d9a97"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_julia_jll.jl/releases/download/Geant4_julia-v0.5.0+0/Geant4_julia.v0.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.14.0.tar.gz"
